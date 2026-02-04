@@ -1,0 +1,79 @@
+.musclemap-layout {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.musclemap-svg-panel, .musclemap-filter-panel {
+  background: #23272f;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+  padding: 2rem 2.5rem;
+  min-width: 320px;
+}
+.musclemap-svg-panel {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.musclemap-svg-wrap {
+  display: flex;
+  gap: 2rem;
+  margin: 1rem 0;
+}
+.muscle-svg {
+  width: 180px;
+  height: 450px;
+  background: #e8ecf3;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+.muscle-svg:hover {
+  box-shadow: 0 4px 16px #646cff44;
+}
+.muscle-selected {
+  margin-top: 1rem;
+  font-weight: 600;
+  color: #646cff;
+}
+.musclemap-filter-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.equipment-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+.equipment-item {
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+@media (max-width: 900px) {
+  .musclemap-layout {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+  .musclemap-svg-panel, .musclemap-filter-panel {
+    min-width: 0;
+    width: 100%;
+    padding: 1rem;
+  }
+  .musclemap-svg-wrap {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+} 
